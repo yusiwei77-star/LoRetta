@@ -18,7 +18,8 @@ preferred-citation:
   type: article
   title: "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching"
   year: 2026
-  journal: "arXiv preprint"
+  journal: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  doi: "10.1109/TPAMI.2026.3759282"
   authors:
     - family-names: Yu
       given-names: Siwei
