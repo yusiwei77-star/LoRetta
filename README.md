@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://doi.org/10.1109/TPAMI.2026.3759282">Paper</a> · <a href="https://www.siweiyu.com/work/loretta/">Project Page</a> · <a href="https://huggingface.co/BRoss123/LoRetta">Model</a></p>
 
-**LoRetta** is a foundation model for dense image matching in remote sensing imagery. It introduces a _localization-and-registration_ paradigm: first localize the matchable overlap with an affine prior, then refine dense correspondences within the aligned frame. The [arXiv preprint](https://arxiv.org/abs/2608.04106) reports **83.3% AUC** on LEVIR-GM — 1.6 points higher than RoMa v2, with **47.8% lower latency**.
+**LoRetta** is a foundation model for dense image matching in remote sensing imagery. It introduces a _localization-and-registration_ paradigm: first localize the matchable overlap with an affine prior, then refine dense correspondences within the aligned frame. On LEVIR-GM, LoRetta achieves **83.3% AUC**, outperforming RoMa v2 by 1.6 points with **47.8% lower inference latency**.
 
 <p align="center">
   <img src="assets/teaser.png" alt="LoRetta architecture" width="95%"/>
