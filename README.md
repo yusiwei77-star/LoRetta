@@ -1,6 +1,6 @@
 # LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching
 
-<p align="center"><a href="https://doi.org/10.1109/TPAMI.2026.3759282">Paper</a> · <a href="https://www.siweiyu.com/work/loretta/">Project Page</a> · <a href="https://huggingface.co/BRoss123/LoRetta">Model</a></p>
+<p align="center"><a href="https://doi.org/10.1109/TPAMI.2026.3759282">Paper</a> · <a href="https://www.siweiyu.com/work/loretta/">Project Page</a> · <a href="https://huggingface.co/BRoss123/LoRetta">Model</a> · <a href="https://huggingface.co/datasets/BRoss123/LEVIR-GM-Test">Dataset</a></p>
 
 **LoRetta** is a foundation model for dense image matching in remote sensing imagery. It introduces a _localization-and-registration_ paradigm: first localize the matchable overlap with an affine prior, then refine dense correspondences within the aligned frame. On LEVIR-GM, LoRetta achieves **83.3% AUC**, outperforming RoMa v2 by 1.6 points with **47.8% lower inference latency**.
 
@@ -8,7 +8,7 @@
   <img src="assets/teaser.png" alt="LoRetta architecture" width="95%"/>
 </p>
 
-Inference code and pretrained weights are available.
+Inference code, pretrained weights, and the [LEVIR-GM test set](https://huggingface.co/datasets/BRoss123/LEVIR-GM-Test) are available.
 
 ## Installation
 
