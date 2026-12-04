@@ -8,7 +8,7 @@
   <img src="assets/teaser.png" alt="LoRetta architecture" width="95%"/>
 </p>
 
-Inference code and pretrained weights are available. The dataset, training code, and evaluation code are coming soon.
+Inference code and pretrained weights are available.
 
 ## Installation
 
